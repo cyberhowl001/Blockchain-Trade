@@ -1,0 +1,16 @@
+.box{
+       background-color: rgba(255, 255, 255, 0.185);
+backdrop-filter: blur(1px);
+
+box-shadow: 26px 26px 30px #141815,
+            -26px -26px 30px #28302b;
+}
+button{
+   background: #1e2420;
+  box-shadow: 26px 26px 96px #141815,
+            -26px -26px 96px #28302b;
+}
+.bo{
+     box-shadow: 26px 26px 96px #141815,
+            -26px -26px 96px #28302b;
+}
